@@ -1,0 +1,16 @@
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\Bitrate.exe
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\Bitrate.deps.json
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\Bitrate.runtimeconfig.json
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\Bitrate.dll
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\Bitrate.pdb
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.AssemblyInfoInputs.cache
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.AssemblyInfo.cs
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.sourcelink.json
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.dll
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\refint\Bitrate.dll
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.pdb
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\Bitrate.genruntimeconfig.cache
+C:\Users\PC\Desktop\Bitrate\Bitrate\obj\Debug\net8.0\ref\Bitrate.dll
+C:\Users\PC\Desktop\Bitrate\Bitrate\bin\Debug\net8.0\device.json
